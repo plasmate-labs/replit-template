@@ -1,0 +1,13 @@
+run = "python main.py"
+entrypoint = "main.py"
+modules = ["python-3.12:v1-20250101-000000"]
+
+[nix]
+channel = "stable-24_11"
+
+[deployment]
+run = ["python", "main.py"]
+
+[[ports]]
+localPort = 8080
+externalPort = 80
